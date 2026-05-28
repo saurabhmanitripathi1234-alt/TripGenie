@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "Tripy",
+    "slug": "tripy",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tripy.app",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Tripy needs access to your microphone for voice commands",
+        "NSLocationWhenInUseUsageDescription": "Tripy needs your location to provide better travel recommendations",
+        "NSSpeechRecognitionUsageDescription": "Tripy uses speech recognition for voice commands"
+      }
+    },
+    "android": {
+      "package": "com.tripy.app",
+      "permissions": [
+        "RECORD_AUDIO",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "NOTIFICATIONS"
+      ]
+    },
+
+    "plugins": [
+      "expo-router",
+"expo-notifications"
+    ],
+    "scheme": "tripy",
+    "extra": {
+      "apiUrl": "http://192.168.2.102:8000/api/v1",
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "your-project-id"
+      }
+    }
+  }
+}
